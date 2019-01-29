@@ -1,6 +1,6 @@
 # 1. Shaman
 ## 1.1. Basic lore
-- Shamans can create spiritual connections with the unseen worlds.
+- Shamans can create spiritual connections with the unseen world.
 - When in the presence of an elemental source, they can control the power of the elements.
 - They can also imbue the souls of living things with elemental power.
 - In dire circumstances, they can perform powerful rituals for great costs.
